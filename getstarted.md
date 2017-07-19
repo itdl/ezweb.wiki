@@ -1,4 +1,4 @@
-This is a guide how to write your application with EZweb. Read Installation to find how to install EZweb.
+This is a guide how to write your application with EZweb. Read [Installation](https://github.com/itdl/ezweb/wiki/installation) to find how to install EZweb.
 
 What work does EZweb do in your application? It receives the request from web client, and forward the request to business layer to process, and then send the response back with JSON or JSONP format.
 
