@@ -6,5 +6,5 @@ Here is the catalog page:
 
 2. [Getting Started](https://github.com/itdl/ezweb/wiki/getstarted) ---how to develop with EZweb mini. 
 
-3. [EZweb family]() ---EZweb tool family.
+3. [EZweb family](https://github.com/itdl/ezweb/wiki/ezwebfamily) ---EZweb tool family.
 
