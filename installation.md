@@ -9,7 +9,22 @@ Two steps to install EZweb, they are:
 * Add configuration to web.xml, 
 like this, 
 
-```` ezweb com.pegasus.ezweb.servlet.EZwebServlet`
-`ezweb /* ````
+`<!-- Servlets -->`
+
+  `<servlet>`
+
+    `<servlet-name>ezweb</servlet-name>`
+
+    `<servlet-class>com.pegasus.ezweb.servlet.EZwebServlet</servlet-class>`
+
+  `</servlet>`
+  
+  `<servlet-mapping>`
+
+    `<servlet-name>ezweb</servlet-name>`
+
+    `<url-pattern>/*</url-pattern>`
+
+  `</servlet-mapping>`
 
 Yes, that is it. You have got EZweb installed. For next, please read GettingStarted and try to write your application with it.
